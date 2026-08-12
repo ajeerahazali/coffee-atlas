@@ -5,8 +5,8 @@
 - Name: Coffee Atlas
 - Build shape: Content-led site
 - Shape confirmation: Confirmed
-- Current KDBM Lite stage: Build
-- Current phase: Local proof complete; ready for optional Ship phase
+- Current KDBM Lite stage: Shipped
+- Current phase: Ship complete
 - Current work card: None
 
 ## Completed work cards
@@ -21,7 +21,7 @@
 
 ## In progress
 
-- [ ] Optional Ship phase not started
+- [x] Ship phase complete
 
 ## Blockers
 
@@ -49,7 +49,7 @@
 - Work Card 03: Complete; sample/static coffee spot cards added
 - Work Card 04: Complete; filter chips added for All, area, vibe, and specialty style
 - Work Card 05: Complete; review fixes applied for accessibility, map link text, and interaction polish
-- Work Card 06: Complete with local proof only; GitHub/Vercel deploy not started
+- Work Card 06: Complete; local proof plus GitHub + Vercel ship proof recorded
 - Completed planning files: `project-brief.md`, `architecture.md`, `design.md`, `build-blueprint.md`, `build-status.md`, `work-cards/01-project-skeleton.md`, `work-cards/02-first-visible-version.md`, `work-cards/03-core-behaviour.md`, `work-cards/04-save-or-polish.md`, `work-cards/05-review-and-fix.md`, `work-cards/06-github-vercel-proof.md`
 - Structure: hero, ranking explanation, filters, ranking cards, source note, footer
 - Primary action: open map link for each coffee spot
@@ -57,6 +57,7 @@
 - Design style: premium and calm, with a warm local cafe feel
 - Design borrow rules: borrow warm cafe color mood and mobile-friendly feel only; do not copy brand, text, photos, claims, or exact layout
 - Proof target: responsive local preview first, then GitHub + Vercel later if the build reaches Ship
+- Ship files added: `vercel.json` SPA rewrites, `vite.config.js`, `README.md`
 
 ## Last verified state
 
@@ -73,10 +74,12 @@
 - Localhost: Ready at `http://localhost:3000/`
 - Build: `npm run build` completed successfully
 - Local proof: app opens at `http://localhost:3000/`; filters, map links, source notes, and mobile layout ready for learner check
-- GitHub/Vercel proof: Not performed; Ship phase not explicitly started
+- GitHub proof: https://github.com/ajeerahazali/coffee-atlas
+- Vercel proof: https://coffee-atlas-eta.vercel.app/
+- Ship proof type: Strong (live Vercel URL + GitHub URL)
 - API scope: No live API; frontend-only manual snapshot version
 - Ranking formula: `rating * log10(review count + 1)`
 
 ## Next instruction for AI
 
-Free manual snapshot version is active. Update card ratings/review counts manually with a `lastChecked` date; run locally with `npm run dev` at `http://localhost:3000/`.
+Ship is complete. Keep the free manual snapshot version. If more work is requested, prefer small content or polish updates, then push to GitHub so Vercel redeploys. Do not add paid APIs, backend, auth, database, or secrets unless the learner and trainer explicitly expand scope.
